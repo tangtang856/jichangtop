@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g17" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <pattern id="p_g17" width="32" height="32" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="4" height="4" rx="1" fill="#10b981" opacity="0.15"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g17)"/>
+  <rect width="960" height="540" fill="url(#p_g17)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#a7f3d0" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#047857"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场测评 #018</text>
+  <text x="68" y="178" fill="#064e3b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">20元主力档横向测评</text>
+  <text x="68" y="230" fill="#064e3b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">：暮光网络 vs 跨</text>
+  <text x="68" y="282" fill="#064e3b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">界 vs 灵动云 …</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#a7f3d0" stroke-width="2"/>
+  <text x="68" y="404" fill="#047857" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场测评</text>
+  <line x1="660" y1="270" x2="512" y2="183" stroke="#047857" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="512" y1="183" x2="729" y2="162" stroke="#10b981" stroke-width="1.5" opacity="0.45"/><line x1="660" y1="270" x2="729" y2="162" stroke="#047857" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="729" y1="162" x2="824" y2="255" stroke="#10b981" stroke-width="1.5" opacity="0.45"/><line x1="660" y1="270" x2="824" y2="255" stroke="#047857" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="824" y1="255" x2="683" y2="390" stroke="#10b981" stroke-width="1.5" opacity="0.45"/><line x1="660" y1="270" x2="683" y2="390" stroke="#047857" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="683" y1="390" x2="523" y2="337" stroke="#10b981" stroke-width="1.5" opacity="0.45"/><line x1="660" y1="270" x2="523" y2="337" stroke="#047857" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="523" y1="337" x2="512" y2="183" stroke="#10b981" stroke-width="1.5" opacity="0.45"/><circle cx="512" cy="183" r="10" fill="#ffffff" stroke="#047857" stroke-width="3"/><circle cx="729" cy="162" r="13" fill="#ffffff" stroke="#047857" stroke-width="3"/><circle cx="824" cy="255" r="16" fill="#ffffff" stroke="#047857" stroke-width="3"/><circle cx="683" cy="390" r="10" fill="#ffffff" stroke="#047857" stroke-width="3"/><circle cx="523" cy="337" r="13" fill="#ffffff" stroke="#047857" stroke-width="3"/><circle cx="660" cy="270" r="28" fill="#047857" opacity="0.16"/><circle cx="660" cy="270" r="14" fill="#047857"/>
+</svg>

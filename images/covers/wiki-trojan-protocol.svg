@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g64" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+    <pattern id="p_g64" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0e7490" stroke-width="1" opacity="0.1"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g64)"/>
+  <rect width="960" height="540" fill="url(#p_g64)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#a5f3fc" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#0e7490"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">知识库 #065</text>
+  <text x="68" y="178" fill="#164e63" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">Trojan 协议基</text>
+  <text x="68" y="230" fill="#164e63" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">础知识：基于标准 T</text>
+  <text x="68" y="282" fill="#164e63" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">LS 伪装的稳定性…</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#a5f3fc" stroke-width="2"/>
+  <text x="68" y="404" fill="#0e7490" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 知识库</text>
+  <rect x="477" y="135" width="350" height="52" rx="12" fill="#fff" stroke="#0e7490" stroke-width="2.5"/>
+                <circle cx="509" cy="161" r="10" fill="#0e7490" opacity="0.85"/>
+                <rect x="533" y="151" width="235" height="8" rx="4" fill="#0e7490" opacity="0.5"/>
+                <rect x="533" y="165" width="95" height="6" rx="3" fill="#a5f3fc"/><rect x="499" y="207" width="350" height="52" rx="12" fill="#fff" stroke="#06b6d4" stroke-width="2.5"/>
+                <circle cx="531" cy="233" r="10" fill="#06b6d4" opacity="0.85"/>
+                <rect x="555" y="223" width="246" height="8" rx="4" fill="#06b6d4" opacity="0.5"/>
+                <rect x="555" y="237" width="138" height="6" rx="3" fill="#a5f3fc"/><rect x="483" y="279" width="350" height="52" rx="12" fill="#fff" stroke="#164e63" stroke-width="2.5"/>
+                <circle cx="515" cy="305" r="10" fill="#164e63" opacity="0.85"/>
+                <rect x="539" y="295" width="189" height="8" rx="4" fill="#164e63" opacity="0.5"/>
+                <rect x="539" y="309" width="154" height="6" rx="3" fill="#a5f3fc"/><rect x="502" y="351" width="350" height="52" rx="12" fill="#fff" stroke="#164e63" stroke-width="2.5"/>
+                <circle cx="534" cy="377" r="10" fill="#164e63" opacity="0.85"/>
+                <rect x="558" y="367" width="144" height="8" rx="4" fill="#164e63" opacity="0.5"/>
+                <rect x="558" y="381" width="111" height="6" rx="3" fill="#a5f3fc"/>
+</svg>

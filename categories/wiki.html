@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>机场节点知识库：基础概念、协议与线路百科 - JichangTop.wiki</title>
+  <meta name="description" content="系统整理机场节点基础知识，涵盖订阅链接、SS/Trojan/VLESS/Hysteria2 协议、IPLC/IEPL 专线与倍率 FAQ。">
+  <meta name="keywords" content="知识库,首选机场推荐,微风网络,暮光网络,飞猫云,无忧,灵猫,闪跃,隐形人,机场节点,JichangTop">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jichangtop.wiki/categories/wiki.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JichangTop 机场节点指南">
+  <meta property="og:title" content="机场节点知识库：基础概念、协议与线路百科 - JichangTop.wiki">
+  <meta property="og:description" content="系统整理机场节点基础知识，涵盖订阅链接、SS/Trojan/VLESS/Hysteria2 协议、IPLC/IEPL 专线与倍率 FAQ。">
+  <meta property="og:url" content="https://jichangtop.wiki/categories/wiki.html">
+  <meta property="og:image" content="https://jichangtop.wiki/images/site-og-default.svg">
+  <link rel="alternate" type="application/rss+xml" title="JichangTop 机场节点指南 RSS" href="../feed.xml">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","url":"https://jichangtop.wiki/categories/wiki.html","name":"知识库","description":"系统整理机场节点基础知识，涵盖订阅链接、SS/Trojan/VLESS/Hysteria2 协议、IPLC/IEPL 专线与倍率 FAQ。","inLanguage":"zh-CN"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichangtop.wiki/"},{"@type":"ListItem","position":2,"name":"知识库","item":"https://jichangtop.wiki/categories/wiki.html"}]}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">跳至正文内容</a>
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html" rel="home">
+      <span class="brand-mark" aria-hidden="true">JT</span>
+      <span class="brand-text"><strong>JichangTop 机场节点指南</strong><small>jichangtop.wiki</small></span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" aria-label="展开或收起主导航">
+    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+    </label>
+    <nav class="primary-nav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../categories/recommend.html">机场推荐</a></li>
+        <li><a href="../categories/ranking.html">机场排行</a></li>
+        <li><a href="../categories/reviews.html">机场测评</a></li>
+        <li><a class="is-active" href="../categories/wiki.html">知识库</a></li>
+        <li><a href="../categories/tutorials.html">使用教程</a></li>
+        <li><a href="../categories/blog.html">博客文章</a></li>
+      </ul>
+      <form class="header-search" method="get" action="../search.html" role="search">
+        <label for="header-search-input" class="sr-only">搜索机场节点文章</label>
+        <input id="header-search-input" type="search" name="q" placeholder="搜索 130 篇指南与教程…">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+<div class="contact-bar" aria-label="快速联络我们">
+  <div class="container contact-bar-inner">
+    <details class="contact-popover">
+      <summary class="contact-trigger">
+        <span aria-hidden="true">&#9993;</span>
+        <span>联络我们</span>
+      </summary>
+      <div class="contact-panel" role="dialog" aria-label="官方联络方式">
+        <span class="contact-panel-badge">官方直连 · 商务与咨询</span>
+        <h2 class="contact-panel-title">联络 JichangTop 编辑部</h2>
+        <p class="contact-panel-desc">欢迎机场品牌合作洽谈、套餐价格与线路勘误、测评收录申请及技术交流，通常 24 小时内响应。</p>
+        <div class="contact-channel-list">
+          <a class="contact-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com?subject=JichangTop.wiki%20%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C%E4%B8%8E%E5%92%A8%E8%AF%A2">
+            <span class="contact-btn-main">
+              <strong>Gmail 商务邮箱</strong>
+              <span>xintangtang888@gmail.com</span>
+            </span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="contact-btn contact-btn-tlg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer nofollow">
+            <span class="contact-btn-main">
+              <strong>Telegram 在线联系</strong>
+              <span>@xintangtang</span>
+            </span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+        <div class="contact-panel-foot">
+          <span>响应时间：工作日优先处理</span>
+          <a href="../contact.html">完整联系页 &rarr;</a>
+        </div>
+      </div>
+    </details>
+  </div>
+</div>
+<main id="main-content" class="site-main" role="main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑导航">
+      <ol><li><a href="../index.html">首页</a></li><li aria-current="page">知识库</li></ol>
+    </nav>
+    <header class="archive-header">
+      <span class="archive-kicker">独立内容栏目 · 共 20 篇</span>
+      <h1 class="archive-title">知识库</h1>
+      <p class="archive-desc">系统整理机场节点基础知识，涵盖订阅链接、SS/Trojan/VLESS/Hysteria2 协议、IPLC/IEPL 专线与倍率 FAQ。</p>
+    </header>
+    <div class="callout callout-summary"><div class="callout-title">栏目说明（共 20 篇）</div><p>本栏目专注「基础概念与原理百科」，适合刚接触机场节点的读者建立准确认知；客户端操作请前往「使用教程」。</p></div>
+    <div class="post-grid">
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/airport-node-basics-and-faq.html">
+          <img src="../images/covers/airport-node-basics-and-faq.svg" alt="机场节点基础概念与常见问题：订阅链接、协议与线路类型全解析" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-07">2026-11-07</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/airport-node-basics-and-faq.html">机场节点基础概念与常见问题：订阅链接、协议与线路类型全解析</a></h2>
+          <p class="post-card-excerpt">面向新手系统解释什么是机场节点、订阅链接、常见代理协议与流量倍率等入门核心概念。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-iplc-vs-iepl.html">
+          <img src="../images/covers/wiki-iplc-vs-iepl.svg" alt="什么是 IPLC 与 IEPL 专线？两者技术差异与晚高峰优势科普" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-07">2026-11-07</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-iplc-vs-iepl.html">什么是 IPLC 与 IEPL 专线？两者技术差异与晚高峰优势科普</a></h2>
+          <p class="post-card-excerpt">通俗拆解 IPLC（国际私有租用电路）与 IEPL（国际以太网专线）的底层传输特点与成本构成。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-bgp-relay-vs-direct.html">
+          <img src="../images/covers/wiki-bgp-relay-vs-direct.svg" alt="BGP 多线中转与普通公网直连的区别：为什么中转更稳？" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-06">2026-11-06</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-bgp-relay-vs-direct.html">BGP 多线中转与普通公网直连的区别：为什么中转更稳？</a></h2>
+          <p class="post-card-excerpt">对比流量经由国内 BGP 机房转发与直接跨公网连接的路由差异，解释晚高峰丢包成因。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-shadowsocks-ss2022.html">
+          <img src="../images/covers/wiki-shadowsocks-ss2022.svg" alt="Shadowsocks 与 SS-2022 协议原理解析：轻量加密与专线搭配" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-06">2026-11-06</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-shadowsocks-ss2022.html">Shadowsocks 与 SS-2022 协议原理解析：轻量加密与专线搭配</a></h2>
+          <p class="post-card-excerpt">介绍 Shadowsocks 及新一代 SS-2022 协议在性能开销、抗重放安全性与客户端兼容性上的表现。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-trojan-protocol.html">
+          <img src="../images/covers/wiki-trojan-protocol.svg" alt="Trojan 协议基础知识：基于标准 TLS 伪装的稳定性特点" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-05">2026-11-05</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-trojan-protocol.html">Trojan 协议基础知识：基于标准 TLS 伪装的稳定性特点</a></h2>
+          <p class="post-card-excerpt">解释 Trojan 协议如何复用 HTTPS/TLS 通道传输代理流量，以及为何主流客户端普遍支持。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-vless-reality.html">
+          <img src="../images/covers/wiki-vless-reality.svg" alt="VLESS 与 Reality 协议详解：现代精简代理架构入门" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-05">2026-11-05</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-vless-reality.html">VLESS 与 Reality 协议详解：现代精简代理架构入门</a></h2>
+          <p class="post-card-excerpt">梳理 VLESS 去除冗余加密与 Reality 握手特性的基本概念及所需客户端内核版本要求。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-hysteria2-tuic-quic.html">
+          <img src="../images/covers/wiki-hysteria2-tuic-quic.svg" alt="Hysteria2 与 TUIC 协议科普：QUIC/UDP 在高丢包网络下的表现" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-04">2026-11-04</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-hysteria2-tuic-quic.html">Hysteria2 与 TUIC 协议科普：QUIC/UDP 在高丢包网络下的表现</a></h2>
+          <p class="post-card-excerpt">介绍基于 UDP/QUIC 的新兴传输协议优势，以及部分运营商对 UDP 限速（QoS）的应对思路。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-traffic-multiplier.html">
+          <img src="../images/covers/wiki-traffic-multiplier.svg" alt="什么是机场节点流量倍率（0.5x / 1x / 2x）？真实流量如何换算" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-04">2026-11-04</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-traffic-multiplier.html">什么是机场节点流量倍率（0.5x / 1x / 2x）？真实流量如何换算</a></h2>
+          <p class="post-card-excerpt">通过具体算例说明高倍率专线与低倍率节点如何影响实际可用流量与真实每 GB 成本。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-ping-vs-bandwidth.html">
+          <img src="../images/covers/wiki-ping-vs-bandwidth.svg" alt="节点延迟（Ping/TCPing）与实际网速的区别：低延迟不等于不卡顿" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-03">2026-11-03</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-ping-vs-bandwidth.html">节点延迟（Ping/TCPing）与实际网速的区别：低延迟不等于不卡顿</a></h2>
+          <p class="post-card-excerpt">厘清往返延迟、单线程带宽、多线程峰值与丢包率四项指标各自影响的真实上网体验。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-native-ip-vs-broadcast.html">
+          <img src="../images/covers/wiki-native-ip-vs-broadcast.svg" alt="原生 IP、广播 IP 与住宅 IP 是什么？对流媒体与 AI 服务的影响" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-03">2026-11-03</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-native-ip-vs-broadcast.html">原生 IP、广播 IP 与住宅 IP 是什么？对流媒体与 AI 服务的影响</a></h2>
+          <p class="post-card-excerpt">科普落地服务器 IP 归属数据库机制，解释为何部分流媒体与 AI 平台对数据中心 IP 存在风控。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-routing-rule-global-direct.html">
+          <img src="../images/covers/wiki-routing-rule-global-direct.svg" alt="代理模式全解：规则模式（Rule）、全局（Global）与直连（Direct）" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-02">2026-11-02</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-routing-rule-global-direct.html">代理模式全解：规则模式（Rule）、全局（Global）与直连（Direct）</a></h2>
+          <p class="post-card-excerpt">说明三种核心代理模式的工作方式，以及为何日常 95% 以上场景都应保持规则模式。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-geoip-geosite.html">
+          <img src="../images/covers/wiki-geoip-geosite.svg" alt="GeoIP 与 GeoSite 规则库是什么？为什么需要定期更新" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-02">2026-11-02</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-geoip-geosite.html">GeoIP 与 GeoSite 规则库是什么？为什么需要定期更新</a></h2>
+          <p class="post-card-excerpt">解析客户端如何依据 IP 段与域名库判断国内外流量，以及数据库过期引发的分流偏差。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-dns-doh-dot.html">
+          <img src="../images/covers/wiki-dns-doh-dot.svg" alt="DNS 污染、Fake-IP 与 DoH/DoT 加密解析基础原理" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-01">2026-11-01</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-dns-doh-dot.html">DNS 污染、Fake-IP 与 DoH/DoT 加密解析基础原理</a></h2>
+          <p class="post-card-excerpt">用易懂方式说明域名解析链路在代理过程中的作用，以及 Fake-IP 模式为何响应更快。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-tun-vs-system-proxy.html">
+          <img src="../images/covers/wiki-tun-vs-system-proxy.svg" alt="TUN 虚拟网卡模式与系统代理有什么区别？各自适用什么软件" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-11-01">2026-11-01</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-tun-vs-system-proxy.html">TUN 虚拟网卡模式与系统代理有什么区别？各自适用什么软件</a></h2>
+          <p class="post-card-excerpt">对比应用层系统代理与系统级 TUN 虚拟网卡的接管范围，解答命令行与游戏软件不走代理的问题。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-subscription-url-safety.html">
+          <img src="../images/covers/wiki-subscription-url-safety.svg" alt="订阅链接与订阅转换安全常识：为什么不要随意粘贴到陌生网站" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-10-31">2026-10-31</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-subscription-url-safety.html">订阅链接与订阅转换安全常识：为什么不要随意粘贴到陌生网站</a></h2>
+          <p class="post-card-excerpt">讲解订阅链接中包含的鉴权 Token 风险，以及泄露后如何第一时间重置保护套餐流量。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-device-ip-limit.html">
+          <img src="../images/covers/wiki-device-ip-limit.svg" alt="机场的「限制设备数」与「限制同时在线 IP 数」有什么区别" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-10-31">2026-10-31</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-device-ip-limit.html">机场的「限制设备数」与「限制同时在线 IP 数」有什么区别</a></h2>
+          <p class="post-card-excerpt">说明路由器下多设备共享同一公网出口 IP 与多地独立并发连接在计费风控上的不同判定。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-peak-hour-congestion.html">
+          <img src="../images/covers/wiki-peak-hour-congestion.svg" alt="为什么每晚 20:00–23:30 节点容易变慢？晚高峰国际出口拥堵原理" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-10-30">2026-10-30</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-peak-hour-congestion.html">为什么每晚 20:00–23:30 节点容易变慢？晚高峰国际出口拥堵原理</a></h2>
+          <p class="post-card-excerpt">从骨干网国际出口带宽瓶颈与节点共享负载两个层面，解释晚高峰体验下降的根源。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-udp-fullcone-nat.html">
+          <img src="../images/covers/wiki-udp-fullcone-nat.svg" alt="UDP 转发与 FullCone NAT 科普：语音通话与联机游戏必备概念" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-10-30">2026-10-30</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-udp-fullcone-nat.html">UDP 转发与 FullCone NAT 科普：语音通话与联机游戏必备概念</a></h2>
+          <p class="post-card-excerpt">解释为何语音会议、视频通话与部分外服联机需要节点支持完整的 UDP 转发能力。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-ipv6-dual-stack.html">
+          <img src="../images/covers/wiki-ipv6-dual-stack.svg" alt="IPv6 与双栈机场节点使用常识：开启前需要注意哪些兼容性问题" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-10-29">2026-10-29</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-ipv6-dual-stack.html">IPv6 与双栈机场节点使用常识：开启前需要注意哪些兼容性问题</a></h2>
+          <p class="post-card-excerpt">介绍家庭宽带开启 IPv6 后可能遇到的代理分流绕过或延迟波动现象及排查思路。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/wiki-node-regions-comparison.html">
+          <img src="../images/covers/wiki-node-regions-comparison.svg" alt="香港、日本、新加坡、美国、台湾节点特点对比：不同需求怎么选地区" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/wiki.html">知识库</a>
+            <time datetime="2026-10-29">2026-10-29</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/wiki-node-regions-comparison.html">香港、日本、新加坡、美国、台湾节点特点对比：不同需求怎么选地区</a></h2>
+          <p class="post-card-excerpt">汇总五大常见海外节点地区的物理延迟、流媒体资源与 AI 工具可用性特征。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">JichangTop 机场节点指南</div>
+        <p class="footer-desc">围绕「首选机场推荐」与机场节点服务，持续更新机场推荐、机场排行、机场测评、知识库、使用教程与博客文章。</p>
+        <p class="footer-contact">Gmail：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a> · Telegram：<a href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer nofollow">@xintangtang</a></p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">内容栏目</h2>
+        <ul class="footer-links">
+          <li><a href="../categories/recommend.html">机场推荐</a> <span class="footer-count">(18)</span></li>
+          <li><a href="../categories/ranking.html">机场排行</a> <span class="footer-count">(14)</span></li>
+          <li><a href="../categories/reviews.html">机场测评</a> <span class="footer-count">(28)</span></li>
+          <li><a href="../categories/wiki.html">知识库</a> <span class="footer-count">(20)</span></li>
+          <li><a href="../categories/tutorials.html">使用教程</a> <span class="footer-count">(30)</span></li>
+          <li><a href="../categories/blog.html">博客文章</a> <span class="footer-count">(20)</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">站点说明</h2>
+        <ul class="footer-links">
+          <li><a href="../about.html">关于本站</a></li>
+          <li><a href="../contact.html">联系与勘误</a></li>
+          <li><a href="../privacy.html">隐私说明</a></li>
+          <li><a href="../tags/index.html">全部标签</a></li>
+          <li><a href="../search.html">站内搜索</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">订阅与索引</h2>
+        <ul class="footer-links">
+          <li><a href="../feed.xml">RSS 2.0 订阅</a></li>
+          <li><a href="../sitemap.xml">XML 站点地图</a></li>
+          <li><a href="../robots.txt">robots.txt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-disclaimer">本站内容仅作网络技术科普、服务方案对比与使用体验整理，价格、线路及可用性信息均标注统计时间，请以各服务商最新公示为准。</p>
+      <p class="footer-copy">&copy; 2026 JichangTop 机场节点指南 (jichangtop.wiki) · <a href="#top">返回顶部 &uarr;</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g91" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <pattern id="p_g91" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#6d28d9" opacity="0.14"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g91)"/>
+  <rect width="960" height="540" fill="url(#p_g91)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#ddd6fe" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#6d28d9"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">博客文章 #092</text>
+  <text x="68" y="178" fill="#4c1d95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">海外流媒体 1080</text>
+  <text x="68" y="230" fill="#4c1d95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">P 与 4K 码率实</text>
+  <text x="68" y="282" fill="#4c1d95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">测常识：需要多大稳…</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="68" y="404" fill="#6d28d9" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 博客文章</text>
+  <rect x="465" y="115" width="390" height="310" rx="16" fill="#fff" stroke="#ddd6fe" stroke-width="2"/>
+        <polygon points="660.0,145.0 778.9,231.4 733.5,371.1 586.5,371.1 541.1,231.4" fill="none" stroke="#ddd6fe" stroke-width="2"/><polygon points="660.0,180.0 745.6,242.2 712.9,342.8 607.1,342.8 574.4,242.2" fill="none" stroke="#ddd6fe" stroke-width="2"/><polygon points="660.0,215.0 712.3,253.0 692.3,314.5 627.7,314.5 607.7,253.0" fill="none" stroke="#ddd6fe" stroke-width="2"/><polygon points="660.0,202.0 752.3,240.0 699.4,324.2 592.4,363.0 561.1,237.9" fill="#8b5cf6" opacity="0.28" stroke="#6d28d9" stroke-width="3"/><circle cx="660.0" cy="202.0" r="6" fill="#6d28d9"/><circle cx="752.3" cy="240.0" r="6" fill="#6d28d9"/><circle cx="699.4" cy="324.2" r="6" fill="#6d28d9"/><circle cx="592.4" cy="363.0" r="6" fill="#6d28d9"/><circle cx="561.1" cy="237.9" r="6" fill="#6d28d9"/>
+</svg>

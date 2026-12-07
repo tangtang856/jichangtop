@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g96" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <pattern id="p_g96" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0369a1" stroke-width="1" opacity="0.1"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g96)"/>
+  <rect width="960" height="540" fill="url(#p_g96)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#bae6fd" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#0369a1"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">博客文章 #097</text>
+  <text x="68" y="178" fill="#0c4a6e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">2026 机场线路趋</text>
+  <text x="68" y="230" fill="#0c4a6e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">势观察：从公网中转向</text>
+  <text x="68" y="282" fill="#0c4a6e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">高性价比专线演进</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#bae6fd" stroke-width="2"/>
+  <text x="68" y="404" fill="#0369a1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 博客文章</text>
+  <line x1="651" y1="266" x2="531" y2="149" stroke="#0369a1" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="531" y1="149" x2="712" y2="144" stroke="#0ea5e9" stroke-width="1.5" opacity="0.45"/><line x1="651" y1="266" x2="712" y2="144" stroke="#0369a1" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="712" y1="144" x2="823" y2="285" stroke="#0ea5e9" stroke-width="1.5" opacity="0.45"/><line x1="651" y1="266" x2="823" y2="285" stroke="#0369a1" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="823" y1="285" x2="698" y2="392" stroke="#0ea5e9" stroke-width="1.5" opacity="0.45"/><line x1="651" y1="266" x2="698" y2="392" stroke="#0369a1" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="698" y1="392" x2="524" y2="365" stroke="#0ea5e9" stroke-width="1.5" opacity="0.45"/><line x1="651" y1="266" x2="524" y2="365" stroke="#0369a1" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="524" y1="365" x2="531" y2="149" stroke="#0ea5e9" stroke-width="1.5" opacity="0.45"/><circle cx="531" cy="149" r="10" fill="#ffffff" stroke="#0369a1" stroke-width="3"/><circle cx="712" cy="144" r="13" fill="#ffffff" stroke="#0369a1" stroke-width="3"/><circle cx="823" cy="285" r="16" fill="#ffffff" stroke="#0369a1" stroke-width="3"/><circle cx="698" cy="392" r="10" fill="#ffffff" stroke="#0369a1" stroke-width="3"/><circle cx="524" cy="365" r="13" fill="#ffffff" stroke="#0369a1" stroke-width="3"/><circle cx="651" cy="266" r="28" fill="#0369a1" opacity="0.16"/><circle cx="651" cy="266" r="14" fill="#0369a1"/>
+</svg>

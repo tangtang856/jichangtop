@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g75" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <pattern id="p_g75" width="32" height="32" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="4" height="4" rx="1" fill="#0ea5e9" opacity="0.15"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g75)"/>
+  <rect width="960" height="540" fill="url(#p_g75)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#bae6fd" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#0369a1"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">知识库 #076</text>
+  <text x="68" y="178" fill="#0c4a6e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">机场的「限制设备数」</text>
+  <text x="68" y="230" fill="#0c4a6e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">与「限制同时在线 I</text>
+  <text x="68" y="282" fill="#0c4a6e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">P 数」有什么区别</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#bae6fd" stroke-width="2"/>
+  <text x="68" y="404" fill="#0369a1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 知识库</text>
+  <path d="M660 120 L780 164 L780 268 C780 342 728 394 660 422 C592 394 540 342 540 268 L540 164 Z" fill="#fff" stroke="#0369a1" stroke-width="3.5"/>
+        <path d="M660 150 L752 184 L752 264 C752 322 712 364 660 386 C608 364 568 322 568 264 L568 184 Z" fill="#f0f9ff"/>
+        <rect x="626" y="256" width="68" height="58" rx="10" fill="#0369a1"/>
+        <path d="M638 256 V236 A22 22 0 0 1 682 236 V256" fill="none" stroke="#0c4a6e" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="660" cy="285" r="7" fill="#fff"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g85" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+    <pattern id="p_g85" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#0e7490" opacity="0.14"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g85)"/>
+  <rect width="960" height="540" fill="url(#p_g85)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#a5f3fc" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#0e7490"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">博客文章 #086</text>
+  <text x="68" y="178" fill="#164e63" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">每月到底需要多少代理</text>
+  <text x="68" y="230" fill="#164e63" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">流量？网页、开发与 </text>
+  <text x="68" y="282" fill="#164e63" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">4K 视频流量消耗…</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#a5f3fc" stroke-width="2"/>
+  <text x="68" y="404" fill="#0e7490" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 博客文章</text>
+  <rect x="458" y="232" width="110" height="76" rx="12" fill="#fff" stroke="#0e7490" stroke-width="3"/>
+        <circle cx="513" cy="270" r="14" fill="#0e7490"/>
+        <path d="M568 270 C618 270 618 175 678 175" fill="none" stroke="#0e7490" stroke-width="3.5"/>
+        <path d="M568 270 C618 270 618 270 678 270" fill="none" stroke="#06b6d4" stroke-width="3.5" stroke-dasharray="7 5"/>
+        <path d="M568 270 C618 270 618 365 678 365" fill="none" stroke="#164e63" stroke-width="3"/>
+        <rect x="678" y="142" width="180" height="64" rx="12" fill="#ecfeff" stroke="#0e7490" stroke-width="2.5"/>
+        <rect x="678" y="238" width="180" height="64" rx="12" fill="#fff" stroke="#06b6d4" stroke-width="2.5"/>
+        <rect x="678" y="334" width="180" height="64" rx="12" fill="#fff" stroke="#a5f3fc" stroke-width="2.5"/>
+</svg>

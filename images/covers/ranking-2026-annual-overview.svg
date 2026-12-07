@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g59" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <pattern id="p_g59" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#4338ca" stroke-width="1" opacity="0.1"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g59)"/>
+  <rect width="960" height="540" fill="url(#p_g59)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#c7d2fe" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#4338ca"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场排行 #060</text>
+  <text x="68" y="178" fill="#312e81" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">2026 年度机场排</text>
+  <text x="68" y="230" fill="#312e81" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">行全景总结：14 款</text>
+  <text x="68" y="282" fill="#312e81" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">品牌定位与一图速查</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="68" y="404" fill="#4338ca" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场排行</text>
+  <circle cx="660" cy="270" r="132" fill="#fff" stroke="#4338ca" stroke-width="2.5"/>
+        <ellipse cx="660" cy="270" rx="64" ry="132" fill="none" stroke="#c7d2fe" stroke-width="2"/>
+        <ellipse cx="660" cy="270" rx="132" ry="52" fill="none" stroke="#c7d2fe" stroke-width="2"/>
+        <line x1="528" y1="270" x2="792" y2="270" stroke="#c7d2fe" stroke-width="1.5"/>
+        <path d="M 565 250 Q 655 150 755 245" fill="none" stroke="#4338ca" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M 580 315 Q 670 230 748 295" fill="none" stroke="#6366f1" stroke-width="3" stroke-dasharray="6 5"/>
+        <circle cx="565" cy="250" r="9" fill="#4338ca"/>
+        <circle cx="755" cy="245" r="9" fill="#6366f1"/>
+        <circle cx="748" cy="295" r="8" fill="#312e81"/>
+</svg>

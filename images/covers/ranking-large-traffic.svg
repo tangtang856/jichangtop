@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g52" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+    <pattern id="p_g52" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#0f766e" opacity="0.14"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g52)"/>
+  <rect width="960" height="540" fill="url(#p_g52)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#0f766e"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场排行 #053</text>
+  <text x="68" y="178" fill="#134e4a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">大流量机场排行榜：重</text>
+  <text x="68" y="230" fill="#134e4a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">度流媒体与下载参考</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#99f6e4" stroke-width="2"/>
+  <text x="68" y="404" fill="#0f766e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场排行</text>
+  <rect x="448" y="118" width="424" height="306" rx="16" fill="#fff" stroke="#99f6e4" stroke-width="2"/><rect x="478" y="150" width="36" height="240" rx="8" fill="#ccfbf1"/>
+                <rect x="478" y="189" width="36" height="201" rx="8" fill="#0f766e"/><rect x="540" y="150" width="36" height="240" rx="8" fill="#ccfbf1"/>
+                <rect x="540" y="201" width="36" height="189" rx="8" fill="#14b8a6"/><rect x="602" y="150" width="36" height="240" rx="8" fill="#ccfbf1"/>
+                <rect x="602" y="202" width="36" height="188" rx="8" fill="#0f766e"/><rect x="664" y="150" width="36" height="240" rx="8" fill="#ccfbf1"/>
+                <rect x="664" y="182" width="36" height="208" rx="8" fill="#14b8a6"/><rect x="726" y="150" width="36" height="240" rx="8" fill="#ccfbf1"/>
+                <rect x="726" y="200" width="36" height="190" rx="8" fill="#0f766e"/><rect x="788" y="150" width="36" height="240" rx="8" fill="#ccfbf1"/>
+                <rect x="788" y="182" width="36" height="208" rx="8" fill="#14b8a6"/>
+</svg>

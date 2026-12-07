@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g87" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fef9c3"/>
+    </linearGradient>
+    <pattern id="p_g87" width="32" height="32" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="4" height="4" rx="1" fill="#eab308" opacity="0.15"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g87)"/>
+  <rect width="960" height="540" fill="url(#p_g87)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#fde047" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#a16207"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">博客文章 #088</text>
+  <text x="68" y="178" fill="#713f12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">多订阅与多设备管理心</text>
+  <text x="68" y="230" fill="#713f12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">得：让手机、电脑和平</text>
+  <text x="68" y="282" fill="#713f12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">板保持配置同步</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#fde047" stroke-width="2"/>
+  <text x="68" y="404" fill="#a16207" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 博客文章</text>
+  <rect x="458" y="232" width="110" height="76" rx="12" fill="#fff" stroke="#a16207" stroke-width="3"/>
+        <circle cx="513" cy="270" r="14" fill="#a16207"/>
+        <path d="M568 270 C618 270 618 175 678 175" fill="none" stroke="#a16207" stroke-width="3.5"/>
+        <path d="M568 270 C618 270 618 270 678 270" fill="none" stroke="#eab308" stroke-width="3.5" stroke-dasharray="7 5"/>
+        <path d="M568 270 C618 270 618 365 678 365" fill="none" stroke="#713f12" stroke-width="3"/>
+        <rect x="678" y="142" width="180" height="64" rx="12" fill="#fefce8" stroke="#a16207" stroke-width="2.5"/>
+        <rect x="678" y="238" width="180" height="64" rx="12" fill="#fff" stroke="#eab308" stroke-width="2.5"/>
+        <rect x="678" y="334" width="180" height="64" rx="12" fill="#fff" stroke="#fde047" stroke-width="2.5"/>
+</svg>

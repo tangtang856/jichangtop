@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g16" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <pattern id="p_g16" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#334155" stroke-width="1" opacity="0.1"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g16)"/>
+  <rect width="960" height="540" fill="url(#p_g16)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#334155"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场测评 #017</text>
+  <text x="68" y="178" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">10元以内大流量机场</text>
+  <text x="68" y="230" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">对决：微风网络 Br</text>
+  <text x="68" y="282" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">eezenet v…</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="68" y="404" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场测评</text>
+  <rect x="470" y="115" width="380" height="310" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+        <circle cx="660" cy="270" r="112" fill="none" stroke="#e2e8f0" stroke-width="18"/>
+        <circle cx="660" cy="270" r="112" fill="none" stroke="#334155" stroke-width="18" stroke-dasharray="233 704" stroke-linecap="round" transform="rotate(-90 660 270)"/>
+        <circle cx="660" cy="270" r="76" fill="none" stroke="#e2e8f0" stroke-width="14"/>
+        <circle cx="660" cy="270" r="76" fill="none" stroke="#0f766e" stroke-width="14" stroke-dasharray="418 478" stroke-linecap="round" transform="rotate(-60 660 270)"/>
+        <circle cx="660" cy="270" r="36" fill="#f8fafc"/>
+        <circle cx="660" cy="270" r="14" fill="#334155"/>
+</svg>

@@ -1,0 +1,8 @@
+config.inc.php
+usr/uploads/*
+!usr/uploads/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db

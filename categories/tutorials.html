@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>机场节点使用教程：30 篇客户端配置与故障排查指南 - JichangTop.wiki</title>
+  <meta name="description" content="覆盖 Windows、macOS、iOS、Android、路由器与电视端的 30 篇实操教程，解决订阅导入、分流规则与排错问题。">
+  <meta name="keywords" content="使用教程,首选机场推荐,微风网络,暮光网络,飞猫云,无忧,灵猫,闪跃,隐形人,机场节点,JichangTop">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jichangtop.wiki/categories/tutorials.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JichangTop 机场节点指南">
+  <meta property="og:title" content="机场节点使用教程：30 篇客户端配置与故障排查指南 - JichangTop.wiki">
+  <meta property="og:description" content="覆盖 Windows、macOS、iOS、Android、路由器与电视端的 30 篇实操教程，解决订阅导入、分流规则与排错问题。">
+  <meta property="og:url" content="https://jichangtop.wiki/categories/tutorials.html">
+  <meta property="og:image" content="https://jichangtop.wiki/images/site-og-default.svg">
+  <link rel="alternate" type="application/rss+xml" title="JichangTop 机场节点指南 RSS" href="../feed.xml">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","url":"https://jichangtop.wiki/categories/tutorials.html","name":"使用教程","description":"覆盖 Windows、macOS、iOS、Android、路由器与电视端的 30 篇实操教程，解决订阅导入、分流规则与排错问题。","inLanguage":"zh-CN"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichangtop.wiki/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://jichangtop.wiki/categories/tutorials.html"}]}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">跳至正文内容</a>
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html" rel="home">
+      <span class="brand-mark" aria-hidden="true">JT</span>
+      <span class="brand-text"><strong>JichangTop 机场节点指南</strong><small>jichangtop.wiki</small></span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" aria-label="展开或收起主导航">
+    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+    </label>
+    <nav class="primary-nav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../categories/recommend.html">机场推荐</a></li>
+        <li><a href="../categories/ranking.html">机场排行</a></li>
+        <li><a href="../categories/reviews.html">机场测评</a></li>
+        <li><a href="../categories/wiki.html">知识库</a></li>
+        <li><a class="is-active" href="../categories/tutorials.html">使用教程</a></li>
+        <li><a href="../categories/blog.html">博客文章</a></li>
+      </ul>
+      <form class="header-search" method="get" action="../search.html" role="search">
+        <label for="header-search-input" class="sr-only">搜索机场节点文章</label>
+        <input id="header-search-input" type="search" name="q" placeholder="搜索 130 篇指南与教程…">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+<div class="contact-bar" aria-label="快速联络我们">
+  <div class="container contact-bar-inner">
+    <details class="contact-popover">
+      <summary class="contact-trigger">
+        <span aria-hidden="true">&#9993;</span>
+        <span>联络我们</span>
+      </summary>
+      <div class="contact-panel" role="dialog" aria-label="官方联络方式">
+        <span class="contact-panel-badge">官方直连 · 商务与咨询</span>
+        <h2 class="contact-panel-title">联络 JichangTop 编辑部</h2>
+        <p class="contact-panel-desc">欢迎机场品牌合作洽谈、套餐价格与线路勘误、测评收录申请及技术交流，通常 24 小时内响应。</p>
+        <div class="contact-channel-list">
+          <a class="contact-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com?subject=JichangTop.wiki%20%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C%E4%B8%8E%E5%92%A8%E8%AF%A2">
+            <span class="contact-btn-main">
+              <strong>Gmail 商务邮箱</strong>
+              <span>xintangtang888@gmail.com</span>
+            </span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="contact-btn contact-btn-tlg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer nofollow">
+            <span class="contact-btn-main">
+              <strong>Telegram 在线联系</strong>
+              <span>@xintangtang</span>
+            </span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+        <div class="contact-panel-foot">
+          <span>响应时间：工作日优先处理</span>
+          <a href="../contact.html">完整联系页 &rarr;</a>
+        </div>
+      </div>
+    </details>
+  </div>
+</div>
+<main id="main-content" class="site-main" role="main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑导航">
+      <ol><li><a href="../index.html">首页</a></li><li aria-current="page">使用教程</li></ol>
+    </nav>
+    <header class="archive-header">
+      <span class="archive-kicker">独立内容栏目 · 共 30 篇</span>
+      <h1 class="archive-title">使用教程</h1>
+      <p class="archive-desc">覆盖 Windows、macOS、iOS、Android、路由器与电视端的 30 篇实操教程，解决订阅导入、分流规则与排错问题。</p>
+    </header>
+    <div class="callout callout-summary"><div class="callout-title">栏目说明（共 30 篇）</div><p>本栏目收录 30 篇动手实操教程，覆盖全平台主流客户端配置、规则分流、DNS 防泄露与常见连接故障排查。</p></div>
+    <div class="post-grid">
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-windows-clash-verge-rev.html">
+          <img src="../images/covers/tutorial-windows-clash-verge-rev.svg" alt="Windows 客户端 Clash Verge Rev 安装与机场订阅导入完整教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-12-05">2026-12-05</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-windows-clash-verge-rev.html">Windows 客户端 Clash Verge Rev 安装与机场订阅导入完整教程</a></h2>
+          <p class="post-card-excerpt">面向 Windows 10/11 平台的 Clash Verge Rev 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-windows-mihomo-party.html">
+          <img src="../images/covers/tutorial-windows-mihomo-party.svg" alt="Windows 端 Mihomo Party 零基础配置与规则分流教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-12-04">2026-12-04</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-windows-mihomo-party.html">Windows 端 Mihomo Party 零基础配置与规则分流教程</a></h2>
+          <p class="post-card-excerpt">面向 Windows 平台的 Mihomo Party 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-windows-v2rayn.html">
+          <img src="../images/covers/tutorial-windows-v2rayn.svg" alt="Windows 平台 v2rayN 订阅设置、内核切换与路由分流教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-12-04">2026-12-04</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-windows-v2rayn.html">Windows 平台 v2rayN 订阅设置、内核切换与路由分流教程</a></h2>
+          <p class="post-card-excerpt">面向 Windows 平台的 v2rayN 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-windows-flclash.html">
+          <img src="../images/covers/tutorial-windows-flclash.svg" alt="Windows 轻量多端客户端 FlClash 订阅导入与使用说明" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-12-03">2026-12-03</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-windows-flclash.html">Windows 轻量多端客户端 FlClash 订阅导入与使用说明</a></h2>
+          <p class="post-card-excerpt">面向 Windows 平台的 FlClash 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-windows-nekoray.html">
+          <img src="../images/covers/tutorial-windows-nekoray.svg" alt="Windows 端 NekoRay / NekoBox 桌面版导入订阅与 TUN 模式指南" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-12-03">2026-12-03</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-windows-nekoray.html">Windows 端 NekoRay / NekoBox 桌面版导入订阅与 TUN 模式指南</a></h2>
+          <p class="post-card-excerpt">面向 Windows 平台的 NekoRay 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-macos-clash-verge-rev.html">
+          <img src="../images/covers/tutorial-macos-clash-verge-rev.svg" alt="macOS（Apple Silicon / Intel）Clash Verge Rev 配置与 TUN 授权教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-12-02">2026-12-02</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-macos-clash-verge-rev.html">macOS（Apple Silicon / Intel）Clash Verge Rev 配置与 TUN 授权教程</a></h2>
+          <p class="post-card-excerpt">面向 macOS 平台的 Clash Verge Rev macOS 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-macos-surge.html">
+          <img src="../images/covers/tutorial-macos-surge.svg" alt="macOS 专业网络工具 Surge 导入机场托管配置与策略组教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-12-02">2026-12-02</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-macos-surge.html">macOS 专业网络工具 Surge 导入机场托管配置与策略组教程</a></h2>
+          <p class="post-card-excerpt">面向 macOS 平台的 Surge macOS 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-macos-stash.html">
+          <img src="../images/covers/tutorial-macos-stash.svg" alt="macOS 端 Stash 客户端订阅导入、复写规则与延迟测速教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-12-01">2026-12-01</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-macos-stash.html">macOS 端 Stash 客户端订阅导入、复写规则与延迟测速教程</a></h2>
+          <p class="post-card-excerpt">面向 macOS 平台的 Stash macOS 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-macos-mihomo-cli.html">
+          <img src="../images/covers/tutorial-macos-mihomo-cli.svg" alt="macOS 终端与开发工具（Git / Homebrew / npm）走机场代理配置指南" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-12-01">2026-12-01</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-macos-mihomo-cli.html">macOS 终端与开发工具（Git / Homebrew / npm）走机场代理配置指南</a></h2>
+          <p class="post-card-excerpt">面向 macOS 平台的 macOS 终端代理 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-macos-dns-tun.html">
+          <img src="../images/covers/tutorial-macos-dns-tun.svg" alt="macOS 开启 TUN 模式后无法联网或 DNS 异常的排查教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-30">2026-11-30</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-macos-dns-tun.html">macOS 开启 TUN 模式后无法联网或 DNS 异常的排查教程</a></h2>
+          <p class="post-card-excerpt">面向 macOS 平台的 macOS TUN 排错 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-ios-shadowrocket.html">
+          <img src="../images/covers/tutorial-ios-shadowrocket.svg" alt="iPhone / iPad 小火箭 Shadowrocket 订阅导入与分流设置教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-30">2026-11-30</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-ios-shadowrocket.html">iPhone / iPad 小火箭 Shadowrocket 订阅导入与分流设置教程</a></h2>
+          <p class="post-card-excerpt">面向 iOS / iPadOS 平台的 Shadowrocket 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-ios-stash.html">
+          <img src="../images/covers/tutorial-ios-stash.svg" alt="iOS 端 Stash 订阅配置、自动测速分组与流媒体分流教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-29">2026-11-29</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-ios-stash.html">iOS 端 Stash 订阅配置、自动测速分组与流媒体分流教程</a></h2>
+          <p class="post-card-excerpt">面向 iOS / iPadOS 平台的 Stash iOS 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-ios-quantumult-x.html">
+          <img src="../images/covers/tutorial-ios-quantumult-x.svg" alt="iOS 端 Quantumult X 节点订阅添加与基础分流规则教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-29">2026-11-29</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-ios-quantumult-x.html">iOS 端 Quantumult X 节点订阅添加与基础分流规则教程</a></h2>
+          <p class="post-card-excerpt">面向 iOS / iPadOS 平台的 Quantumult X 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-ios-loon.html">
+          <img src="../images/covers/tutorial-ios-loon.svg" alt="iOS 客户端 Loon 导入机场订阅与策略组自动切换教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-28">2026-11-28</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-ios-loon.html">iOS 客户端 Loon 导入机场订阅与策略组自动切换教程</a></h2>
+          <p class="post-card-excerpt">面向 iOS / iPadOS 平台的 Loon 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-ios-singbox.html">
+          <img src="../images/covers/tutorial-ios-singbox.svg" alt="iOS 端 Sing-box（SFA/SFI）导入现代协议订阅（VLESS/Hysteria2）教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-28">2026-11-28</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-ios-singbox.html">iOS 端 Sing-box（SFA/SFI）导入现代协议订阅（VLESS/Hysteria2）教程</a></h2>
+          <p class="post-card-excerpt">面向 iOS / iPadOS 平台的 Sing-box iOS 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-android-clash-meta.html">
+          <img src="../images/covers/tutorial-android-clash-meta.svg" alt="Android 手机 Clash Meta for Android 安装与机场订阅导入教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-27">2026-11-27</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-android-clash-meta.html">Android 手机 Clash Meta for Android 安装与机场订阅导入教程</a></h2>
+          <p class="post-card-excerpt">面向 Android 平台的 Clash Meta Android 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-android-v2rayng.html">
+          <img src="../images/covers/tutorial-android-v2rayng.svg" alt="Android 端 v2rayNG 订阅更新、分流路由与延迟测试教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-27">2026-11-27</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-android-v2rayng.html">Android 端 v2rayNG 订阅更新、分流路由与延迟测试教程</a></h2>
+          <p class="post-card-excerpt">面向 Android 平台的 v2rayNG 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-android-flclash.html">
+          <img src="../images/covers/tutorial-android-flclash.svg" alt="Android 端 FlClash 跨平台一致配置与自动更新教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-26">2026-11-26</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-android-flclash.html">Android 端 FlClash 跨平台一致配置与自动更新教程</a></h2>
+          <p class="post-card-excerpt">面向 Android 平台的 FlClash Android 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-android-nekobox.html">
+          <img src="../images/covers/tutorial-android-nekobox.svg" alt="Android 客户端 NekoBox 导入多协议订阅与绕过国内应用指南" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-26">2026-11-26</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-android-nekobox.html">Android 客户端 NekoBox 导入多协议订阅与绕过国内应用指南</a></h2>
+          <p class="post-card-excerpt">面向 Android 平台的 NekoBox Android 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-android-battery-keepalive.html">
+          <img src="../images/covers/tutorial-android-battery-keepalive.svg" alt="Android 手机挂机场节点锁屏断流？后台保活与省电设置教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-25">2026-11-25</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-android-battery-keepalive.html">Android 手机挂机场节点锁屏断流？后台保活与省电设置教程</a></h2>
+          <p class="post-card-excerpt">面向 Android 平台的 Android 后台保活 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-openwrt-passwall.html">
+          <img src="../images/covers/tutorial-openwrt-passwall.svg" alt="软路由 OpenWrt PassWall 订阅导入与全家设备透明代理教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-25">2026-11-25</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-openwrt-passwall.html">软路由 OpenWrt PassWall 订阅导入与全家设备透明代理教程</a></h2>
+          <p class="post-card-excerpt">面向 OpenWrt 软路由 平台的 OpenWrt PassWall 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-openwrt-openclash.html">
+          <img src="../images/covers/tutorial-openwrt-openclash.svg" alt="OpenWrt OpenClash 覆写配置、Fake-IP 模式与内存优化教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-24">2026-11-24</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-openwrt-openclash.html">OpenWrt OpenClash 覆写配置、Fake-IP 模式与内存优化教程</a></h2>
+          <p class="post-card-excerpt">面向 OpenWrt 软路由 平台的 OpenClash 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-apple-tv-proxy.html">
+          <img src="../images/covers/tutorial-apple-tv-proxy.svg" alt="Apple TV 4K 配置机场节点观看海外 4K 流媒体完整教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-24">2026-11-24</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-apple-tv-proxy.html">Apple TV 4K 配置机场节点观看海外 4K 流媒体完整教程</a></h2>
+          <p class="post-card-excerpt">面向 tvOS 平台的 Apple TV 代理 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-android-tv-proxy.html">
+          <img src="../images/covers/tutorial-android-tv-proxy.svg" alt="Android TV / 电视盒子安装客户端导入机场订阅教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-23">2026-11-23</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-android-tv-proxy.html">Android TV / 电视盒子安装客户端导入机场订阅教程</a></h2>
+          <p class="post-card-excerpt">面向 Android TV 平台的 Android TV 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-lan-share-proxy.html">
+          <img src="../images/covers/tutorial-lan-share-proxy.svg" alt="不开软路由也能共享：电脑开启局域网代理供手机/游戏机使用教程" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-23">2026-11-23</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-lan-share-proxy.html">不开软路由也能共享：电脑开启局域网代理供手机/游戏机使用教程</a></h2>
+          <p class="post-card-excerpt">面向 Windows / macOS 平台的 局域网共享代理 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/airport-client-troubleshooting-guide.html">
+          <img src="../images/covers/airport-client-troubleshooting-guide.svg" alt="机场节点使用教程与常见设置排错：订阅导入、分流异常与延迟优化" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-22">2026-11-22</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/airport-client-troubleshooting-guide.html">机场节点使用教程与常见设置排错：订阅导入、分流异常与延迟优化</a></h2>
+          <p class="post-card-excerpt">面向 全平台 平台的 常见故障排查 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-custom-routing-rules.html">
+          <img src="../images/covers/tutorial-custom-routing-rules.svg" alt="自定义分流规则教程：如何为 AI 工具、流媒体与工作域名指定节点" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-22">2026-11-22</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-custom-routing-rules.html">自定义分流规则教程：如何为 AI 工具、流媒体与工作域名指定节点</a></h2>
+          <p class="post-card-excerpt">面向 Clash / Surge / Stash 平台的 自定义分流规则 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-dns-leak-prevention.html">
+          <img src="../images/covers/tutorial-dns-leak-prevention.svg" alt="DNS 污染与泄露排查教程：如何配置加密 DNS 保障解析准确" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-21">2026-11-21</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-dns-leak-prevention.html">DNS 污染与泄露排查教程：如何配置加密 DNS 保障解析准确</a></h2>
+          <p class="post-card-excerpt">面向 全平台 平台的 DNS 防泄露配置 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-peak-hour-speedtest.html">
+          <img src="../images/covers/tutorial-peak-hour-speedtest.svg" alt="晚高峰节点测速与延迟优化教程：如何科学选出最稳主力节点" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-21">2026-11-21</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-peak-hour-speedtest.html">晚高峰节点测速与延迟优化教程：如何科学选出最稳主力节点</a></h2>
+          <p class="post-card-excerpt">面向 全平台 平台的 晚高峰测速方法 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <a class="post-card-media" href="../posts/tutorial-multi-airport-failover.html">
+          <img src="../images/covers/tutorial-multi-airport-failover.svg" alt="双机场主备聚合配置教程：如何在主力节点波动时自动切换备用线路" width="640" height="360" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <div class="post-card-meta">
+            <a class="meta-cat" href="../categories/tutorials.html">使用教程</a>
+            <time datetime="2026-11-20">2026-11-20</time>
+          </div>
+          <h2 class="post-card-title"><a href="../posts/tutorial-multi-airport-failover.html">双机场主备聚合配置教程：如何在主力节点波动时自动切换备用线路</a></h2>
+          <p class="post-card-excerpt">面向 Clash / Mihomo 平台的 多机场主备聚合 实操教程：从订阅导入、规则分流到延迟测速与常见故障排查，帮助新手快速稳定上手机场节点。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">JichangTop 机场节点指南</div>
+        <p class="footer-desc">围绕「首选机场推荐」与机场节点服务，持续更新机场推荐、机场排行、机场测评、知识库、使用教程与博客文章。</p>
+        <p class="footer-contact">Gmail：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a> · Telegram：<a href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer nofollow">@xintangtang</a></p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">内容栏目</h2>
+        <ul class="footer-links">
+          <li><a href="../categories/recommend.html">机场推荐</a> <span class="footer-count">(18)</span></li>
+          <li><a href="../categories/ranking.html">机场排行</a> <span class="footer-count">(14)</span></li>
+          <li><a href="../categories/reviews.html">机场测评</a> <span class="footer-count">(28)</span></li>
+          <li><a href="../categories/wiki.html">知识库</a> <span class="footer-count">(20)</span></li>
+          <li><a href="../categories/tutorials.html">使用教程</a> <span class="footer-count">(30)</span></li>
+          <li><a href="../categories/blog.html">博客文章</a> <span class="footer-count">(20)</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">站点说明</h2>
+        <ul class="footer-links">
+          <li><a href="../about.html">关于本站</a></li>
+          <li><a href="../contact.html">联系与勘误</a></li>
+          <li><a href="../privacy.html">隐私说明</a></li>
+          <li><a href="../tags/index.html">全部标签</a></li>
+          <li><a href="../search.html">站内搜索</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">订阅与索引</h2>
+        <ul class="footer-links">
+          <li><a href="../feed.xml">RSS 2.0 订阅</a></li>
+          <li><a href="../sitemap.xml">XML 站点地图</a></li>
+          <li><a href="../robots.txt">robots.txt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-disclaimer">本站内容仅作网络技术科普、服务方案对比与使用体验整理，价格、线路及可用性信息均标注统计时间，请以各服务商最新公示为准。</p>
+      <p class="footer-copy">&copy; 2026 JichangTop 机场节点指南 (jichangtop.wiki) · <a href="#top">返回顶部 &uarr;</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

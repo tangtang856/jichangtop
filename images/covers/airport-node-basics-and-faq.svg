@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g60" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <pattern id="p_g60" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#c2410c" opacity="0.14"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g60)"/>
+  <rect width="960" height="540" fill="url(#p_g60)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#fed7aa" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#c2410c"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">知识库 #061</text>
+  <text x="68" y="178" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">机场节点基础概念与常</text>
+  <text x="68" y="230" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">见问题：订阅链接、协</text>
+  <text x="68" y="282" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">议与线路类型全解析</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#fed7aa" stroke-width="2"/>
+  <text x="68" y="404" fill="#c2410c" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 知识库</text>
+  <rect x="445" y="120" width="430" height="300" rx="16" fill="#fff" stroke="#fed7aa" stroke-width="2"/>
+        <line x1="460" y1="200" x2="860" y2="200" stroke="#fed7aa" stroke-dasharray="4 4"/>
+        <line x1="460" y1="300" x2="860" y2="300" stroke="#fed7aa" stroke-dasharray="4 4"/>
+        <polygon points="460,400 460,360 540,314 620,267 700,236 780,213 860,144 860,400" fill="#f97316" opacity="0.18"/>
+        <polyline fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="460,360 540,314 620,267 700,236 780,213 860,144"/>
+        <circle cx="460" cy="360" r="6" fill="#fff" stroke="#c2410c" stroke-width="3"/><circle cx="540" cy="314" r="6" fill="#fff" stroke="#c2410c" stroke-width="3"/><circle cx="620" cy="267" r="6" fill="#fff" stroke="#c2410c" stroke-width="3"/><circle cx="700" cy="236" r="6" fill="#fff" stroke="#c2410c" stroke-width="3"/><circle cx="780" cy="213" r="6" fill="#fff" stroke="#c2410c" stroke-width="3"/><circle cx="860" cy="144" r="6" fill="#fff" stroke="#c2410c" stroke-width="3"/>
+</svg>

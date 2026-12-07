@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g97" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <pattern id="p_g97" width="32" height="32" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="4" height="4" rx="1" fill="#0f766e" opacity="0.15"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g97)"/>
+  <rect width="960" height="540" fill="url(#p_g97)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#334155"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">博客文章 #098</text>
+  <text x="68" y="178" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">如何科学记录本地测速</text>
+  <text x="68" y="230" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">日志？建立属于自己的</text>
+  <text x="68" y="282" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">长期机场对比档案</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="68" y="404" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 博客文章</text>
+  <circle cx="660" cy="270" r="132" fill="#fff" stroke="#334155" stroke-width="2.5"/>
+        <ellipse cx="660" cy="270" rx="64" ry="132" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+        <ellipse cx="660" cy="270" rx="132" ry="52" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+        <line x1="528" y1="270" x2="792" y2="270" stroke="#cbd5e1" stroke-width="1.5"/>
+        <path d="M 565 250 Q 655 150 755 245" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M 580 315 Q 670 230 748 295" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 5"/>
+        <circle cx="565" cy="250" r="9" fill="#334155"/>
+        <circle cx="755" cy="245" r="9" fill="#0f766e"/>
+        <circle cx="748" cy="295" r="8" fill="#0f172a"/>
+</svg>

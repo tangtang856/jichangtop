@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g108" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <pattern id="p_g108" width="32" height="32" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="4" height="4" rx="1" fill="#f97316" opacity="0.15"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g108)"/>
+  <rect width="960" height="540" fill="url(#p_g108)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#fed7aa" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#c2410c"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">使用教程 #109</text>
+  <text x="68" y="178" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">macOS 终端与开</text>
+  <text x="68" y="230" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">发工具走机场代理配置</text>
+  <text x="68" y="282" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">指南</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#fed7aa" stroke-width="2"/>
+  <text x="68" y="404" fill="#c2410c" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 使用教程</text>
+  <rect x="460" y="130" width="400" height="275" rx="14" fill="#fff" stroke="#c2410c" stroke-width="2.5"/>
+          <rect x="460" y="130" width="400" height="38" rx="14" fill="#ffedd5"/>
+          <circle cx="486" cy="149" r="6" fill="#ef4444" opacity="0.8"/>
+          <circle cx="506" cy="149" r="6" fill="#f59e0b" opacity="0.8"/>
+          <circle cx="526" cy="149" r="6" fill="#10b981" opacity="0.8"/>
+          <rect x="488" y="192" width="140" height="90" rx="10" fill="#fff7ed" stroke="#fed7aa"/>
+          <rect x="646" y="192" width="186" height="90" rx="10" fill="#fff7ed" stroke="#fed7aa"/>
+          <rect x="488" y="302" width="344" height="74" rx="10" fill="#c2410c" opacity="0.12"/>
+          <circle cx="524" cy="339" r="14" fill="#c2410c"/>
+          <rect x="554" y="328" width="190" height="10" rx="5" fill="#c2410c" opacity="0.7"/>
+          <rect x="554" y="346" width="120" height="8" rx="4" fill="#f97316" opacity="0.5"/>
+</svg>

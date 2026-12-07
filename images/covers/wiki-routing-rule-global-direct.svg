@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g70" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <pattern id="p_g70" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#6d28d9" opacity="0.14"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g70)"/>
+  <rect width="960" height="540" fill="url(#p_g70)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#ddd6fe" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#6d28d9"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">知识库 #071</text>
+  <text x="68" y="178" fill="#4c1d95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">代理模式全解：规则模</text>
+  <text x="68" y="230" fill="#4c1d95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">式、全局与直连</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="68" y="404" fill="#6d28d9" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 知识库</text>
+  <line x1="630" y1="255" x2="512" y2="172" stroke="#6d28d9" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="512" y1="172" x2="724" y2="152" stroke="#8b5cf6" stroke-width="1.5" opacity="0.45"/><line x1="630" y1="255" x2="724" y2="152" stroke="#6d28d9" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="724" y1="152" x2="808" y2="286" stroke="#8b5cf6" stroke-width="1.5" opacity="0.45"/><line x1="630" y1="255" x2="808" y2="286" stroke="#6d28d9" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="808" y1="286" x2="673" y2="356" stroke="#8b5cf6" stroke-width="1.5" opacity="0.45"/><line x1="630" y1="255" x2="673" y2="356" stroke="#6d28d9" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="673" y1="356" x2="506" y2="323" stroke="#8b5cf6" stroke-width="1.5" opacity="0.45"/><line x1="630" y1="255" x2="506" y2="323" stroke="#6d28d9" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="506" y1="323" x2="512" y2="172" stroke="#8b5cf6" stroke-width="1.5" opacity="0.45"/><circle cx="512" cy="172" r="10" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/><circle cx="724" cy="152" r="13" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/><circle cx="808" cy="286" r="16" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/><circle cx="673" cy="356" r="10" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/><circle cx="506" cy="323" r="13" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/><circle cx="630" cy="255" r="28" fill="#6d28d9" opacity="0.16"/><circle cx="630" cy="255" r="14" fill="#6d28d9"/>
+</svg>

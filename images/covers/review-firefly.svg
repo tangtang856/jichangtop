@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g6" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <pattern id="p_g6" width="32" height="32" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="4" height="4" rx="1" fill="#6366f1" opacity="0.15"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g6)"/>
+  <rect width="960" height="540" fill="url(#p_g6)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#c7d2fe" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#4338ca"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">TOP 7 · ¥8/月起</text>
+  <text x="68" y="178" fill="#312e81" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">萤火虫机场如何？20</text>
+  <text x="68" y="230" fill="#312e81" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">26 套餐价格、60</text>
+  <text x="68" y="282" fill="#312e81" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">GB 流量与节点深…</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="68" y="404" fill="#4338ca" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场测评</text>
+  <rect x="470" y="115" width="380" height="310" rx="16" fill="#fff" stroke="#c7d2fe" stroke-width="2"/>
+        <circle cx="660" cy="270" r="112" fill="none" stroke="#e0e7ff" stroke-width="18"/>
+        <circle cx="660" cy="270" r="112" fill="none" stroke="#4338ca" stroke-width="18" stroke-dasharray="441 704" stroke-linecap="round" transform="rotate(-90 660 270)"/>
+        <circle cx="660" cy="270" r="76" fill="none" stroke="#e0e7ff" stroke-width="14"/>
+        <circle cx="660" cy="270" r="76" fill="none" stroke="#6366f1" stroke-width="14" stroke-dasharray="256 478" stroke-linecap="round" transform="rotate(-60 660 270)"/>
+        <circle cx="660" cy="270" r="36" fill="#eef2ff"/>
+        <circle cx="660" cy="270" r="14" fill="#4338ca"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g82" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <pattern id="p_g82" width="32" height="32" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="4" height="4" rx="1" fill="#f97316" opacity="0.15"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g82)"/>
+  <rect width="960" height="540" fill="url(#p_g82)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#fed7aa" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#c2410c"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">博客文章 #083</text>
+  <text x="68" y="178" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">为什么第一次选购机场</text>
+  <text x="68" y="230" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">强烈建议先月付，而不</text>
+  <text x="68" y="282" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">是直接年付？</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#fed7aa" stroke-width="2"/>
+  <text x="68" y="404" fill="#c2410c" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 博客文章</text>
+  <line x1="634" y1="242" x2="521" y2="152" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="521" y1="152" x2="688" y2="153" stroke="#f97316" stroke-width="1.5" opacity="0.45"/><line x1="634" y1="242" x2="688" y2="153" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="688" y1="153" x2="816" y2="269" stroke="#f97316" stroke-width="1.5" opacity="0.45"/><line x1="634" y1="242" x2="816" y2="269" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="816" y1="269" x2="690" y2="372" stroke="#f97316" stroke-width="1.5" opacity="0.45"/><line x1="634" y1="242" x2="690" y2="372" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="690" y1="372" x2="514" y2="364" stroke="#f97316" stroke-width="1.5" opacity="0.45"/><line x1="634" y1="242" x2="514" y2="364" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.65"/><line x1="514" y1="364" x2="521" y2="152" stroke="#f97316" stroke-width="1.5" opacity="0.45"/><circle cx="521" cy="152" r="10" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="688" cy="153" r="13" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="816" cy="269" r="16" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="690" cy="372" r="10" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="514" cy="364" r="13" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="634" cy="242" r="28" fill="#c2410c" opacity="0.16"/><circle cx="634" cy="242" r="14" fill="#c2410c"/>
+</svg>

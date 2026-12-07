@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g48" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <pattern id="p_g48" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0369a1" stroke-width="1" opacity="0.1"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g48)"/>
+  <rect width="960" height="540" fill="url(#p_g48)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#bae6fd" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#0369a1"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场排行 #049</text>
+  <text x="68" y="178" fill="#0c4a6e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">2026 IPLC </text>
+  <text x="68" y="230" fill="#0c4a6e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">/ IEPL 专线机</text>
+  <text x="68" y="282" fill="#0c4a6e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">场排行榜：晚高峰低…</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#bae6fd" stroke-width="2"/>
+  <text x="68" y="404" fill="#0369a1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场排行</text>
+  <rect x="474" y="135" width="350" height="52" rx="12" fill="#fff" stroke="#0369a1" stroke-width="2.5"/>
+                <circle cx="506" cy="161" r="10" fill="#0369a1" opacity="0.85"/>
+                <rect x="530" y="151" width="199" height="8" rx="4" fill="#0369a1" opacity="0.5"/>
+                <rect x="530" y="165" width="119" height="6" rx="3" fill="#bae6fd"/><rect x="490" y="207" width="350" height="52" rx="12" fill="#fff" stroke="#0ea5e9" stroke-width="2.5"/>
+                <circle cx="522" cy="233" r="10" fill="#0ea5e9" opacity="0.85"/>
+                <rect x="546" y="223" width="237" height="8" rx="4" fill="#0ea5e9" opacity="0.5"/>
+                <rect x="546" y="237" width="163" height="6" rx="3" fill="#bae6fd"/><rect x="478" y="279" width="350" height="52" rx="12" fill="#fff" stroke="#0c4a6e" stroke-width="2.5"/>
+                <circle cx="510" cy="305" r="10" fill="#0c4a6e" opacity="0.85"/>
+                <rect x="534" y="295" width="186" height="8" rx="4" fill="#0c4a6e" opacity="0.5"/>
+                <rect x="534" y="309" width="124" height="6" rx="3" fill="#bae6fd"/><rect x="499" y="351" width="350" height="52" rx="12" fill="#fff" stroke="#0c4a6e" stroke-width="2.5"/>
+                <circle cx="531" cy="377" r="10" fill="#0c4a6e" opacity="0.85"/>
+                <rect x="555" y="367" width="204" height="8" rx="4" fill="#0c4a6e" opacity="0.5"/>
+                <rect x="555" y="381" width="164" height="6" rx="3" fill="#bae6fd"/>
+</svg>

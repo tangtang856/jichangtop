@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g33" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <pattern id="p_g33" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#1d4ed8" opacity="0.14"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g33)"/>
+  <rect width="960" height="540" fill="url(#p_g33)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#bfdbfe" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#1d4ed8"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场推荐 #034</text>
+  <text x="68" y="178" fill="#1e3a8a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">AI 工具重度用户机</text>
+  <text x="68" y="230" fill="#1e3a8a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">场推荐：ChatGP</text>
+  <text x="68" y="282" fill="#1e3a8a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">T、Claude …</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#bfdbfe" stroke-width="2"/>
+  <text x="68" y="404" fill="#1d4ed8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场推荐</text>
+  <rect x="465" y="115" width="390" height="310" rx="16" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+        <polygon points="660.0,145.0 778.9,231.4 733.5,371.1 586.5,371.1 541.1,231.4" fill="none" stroke="#bfdbfe" stroke-width="2"/><polygon points="660.0,180.0 745.6,242.2 712.9,342.8 607.1,342.8 574.4,242.2" fill="none" stroke="#bfdbfe" stroke-width="2"/><polygon points="660.0,215.0 712.3,253.0 692.3,314.5 627.7,314.5 607.7,253.0" fill="none" stroke="#bfdbfe" stroke-width="2"/><polygon points="660.0,174.0 764.6,236.0 721.1,354.1 597.1,356.6 562.0,238.2" fill="#3b82f6" opacity="0.28" stroke="#1d4ed8" stroke-width="3"/><circle cx="660.0" cy="174.0" r="6" fill="#1d4ed8"/><circle cx="764.6" cy="236.0" r="6" fill="#1d4ed8"/><circle cx="721.1" cy="354.1" r="6" fill="#1d4ed8"/><circle cx="597.1" cy="356.6" r="6" fill="#1d4ed8"/><circle cx="562.0" cy="238.2" r="6" fill="#1d4ed8"/>
+</svg>

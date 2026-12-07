@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g54" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fef9c3"/>
+    </linearGradient>
+    <pattern id="p_g54" width="32" height="32" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="4" height="4" rx="1" fill="#eab308" opacity="0.15"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g54)"/>
+  <rect width="960" height="540" fill="url(#p_g54)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#fde047" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#a16207"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场排行 #055</text>
+  <text x="68" y="178" fill="#713f12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">4K 流媒体观看体验</text>
+  <text x="68" y="230" fill="#713f12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">排行参考：大流量与高</text>
+  <text x="68" y="282" fill="#713f12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">带宽节点汇总</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#fde047" stroke-width="2"/>
+  <text x="68" y="404" fill="#a16207" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场排行</text>
+  <rect x="448" y="118" width="424" height="306" rx="16" fill="#fff" stroke="#fde047" stroke-width="2"/>
+        <polyline fill="none" stroke="#a16207" stroke-width="4" points="490,349 602,294 714,256 826,217"/>
+        <line x1="490" y1="349" x2="490" y2="395" stroke="#fde047" stroke-dasharray="4 4"/>
+          <circle cx="490" cy="349" r="14" fill="#fff" stroke="#a16207" stroke-width="3.5"/><line x1="602" y1="294" x2="602" y2="395" stroke="#fde047" stroke-dasharray="4 4"/>
+          <circle cx="602" cy="294" r="14" fill="#fff" stroke="#a16207" stroke-width="3.5"/><line x1="714" y1="256" x2="714" y2="395" stroke="#fde047" stroke-dasharray="4 4"/>
+          <circle cx="714" cy="256" r="14" fill="#fff" stroke="#a16207" stroke-width="3.5"/><line x1="826" y1="217" x2="826" y2="395" stroke="#fde047" stroke-dasharray="4 4"/>
+          <circle cx="826" cy="217" r="14" fill="#a16207" stroke="#a16207" stroke-width="3.5"/>
+</svg>

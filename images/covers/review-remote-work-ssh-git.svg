@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g26" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <pattern id="p_g26" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="20" stroke="#334155" stroke-width="1.5" opacity="0.09"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g26)"/>
+  <rect width="960" height="540" fill="url(#p_g26)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#334155"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场测评 #027</text>
+  <text x="68" y="178" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">远程办公、SSH 与</text>
+  <text x="68" y="230" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800"> Git 长连接不断</text>
+  <text x="68" y="282" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">流专项测评标准</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="68" y="404" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场测评</text>
+  <rect x="445" y="115" width="430" height="310" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><rect x="470" y="148" width="375" height="24" rx="12" fill="#e2e8f0"/>
+                <rect x="470" y="148" width="270" height="24" rx="12" fill="#334155"/><rect x="470" y="202" width="375" height="24" rx="12" fill="#e2e8f0"/>
+                <rect x="470" y="202" width="202" height="24" rx="12" fill="#0f766e"/><rect x="470" y="256" width="375" height="24" rx="12" fill="#e2e8f0"/>
+                <rect x="470" y="256" width="331" height="24" rx="12" fill="#334155"/><rect x="470" y="310" width="375" height="24" rx="12" fill="#e2e8f0"/>
+                <rect x="470" y="310" width="347" height="24" rx="12" fill="#0f766e"/><rect x="470" y="364" width="375" height="24" rx="12" fill="#e2e8f0"/>
+                <rect x="470" y="364" width="294" height="24" rx="12" fill="#334155"/>
+</svg>

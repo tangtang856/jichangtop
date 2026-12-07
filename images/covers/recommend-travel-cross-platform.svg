@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g43" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <pattern id="p_g43" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#c2410c" stroke-width="1" opacity="0.1"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g43)"/>
+  <rect width="960" height="540" fill="url(#p_g43)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#fed7aa" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#c2410c"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场推荐 #044</text>
+  <text x="68" y="178" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">出差与跨平台移动办公</text>
+  <text x="68" y="230" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">机场推荐：iOS/m</text>
+  <text x="68" y="282" fill="#7c2d12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">acOS/Wind…</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#fed7aa" stroke-width="2"/>
+  <text x="68" y="404" fill="#c2410c" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场推荐</text>
+  <rect x="474" y="135" width="350" height="52" rx="12" fill="#fff" stroke="#c2410c" stroke-width="2.5"/>
+                <circle cx="506" cy="161" r="10" fill="#c2410c" opacity="0.85"/>
+                <rect x="530" y="151" width="228" height="8" rx="4" fill="#c2410c" opacity="0.5"/>
+                <rect x="530" y="165" width="148" height="6" rx="3" fill="#fed7aa"/><rect x="497" y="207" width="350" height="52" rx="12" fill="#fff" stroke="#f97316" stroke-width="2.5"/>
+                <circle cx="529" cy="233" r="10" fill="#f97316" opacity="0.85"/>
+                <rect x="553" y="223" width="154" height="8" rx="4" fill="#f97316" opacity="0.5"/>
+                <rect x="553" y="237" width="122" height="6" rx="3" fill="#fed7aa"/><rect x="482" y="279" width="350" height="52" rx="12" fill="#fff" stroke="#7c2d12" stroke-width="2.5"/>
+                <circle cx="514" cy="305" r="10" fill="#7c2d12" opacity="0.85"/>
+                <rect x="538" y="295" width="136" height="8" rx="4" fill="#7c2d12" opacity="0.5"/>
+                <rect x="538" y="309" width="141" height="6" rx="3" fill="#fed7aa"/><rect x="494" y="351" width="350" height="52" rx="12" fill="#fff" stroke="#7c2d12" stroke-width="2.5"/>
+                <circle cx="526" cy="377" r="10" fill="#7c2d12" opacity="0.85"/>
+                <rect x="550" y="367" width="221" height="8" rx="4" fill="#7c2d12" opacity="0.5"/>
+                <rect x="550" y="381" width="121" height="6" rx="3" fill="#fed7aa"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g22" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <pattern id="p_g22" width="32" height="32" patternUnits="userSpaceOnUse"><rect x="14" y="14" width="4" height="4" rx="1" fill="#6366f1" opacity="0.15"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g22)"/>
+  <rect width="960" height="540" fill="url(#p_g22)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#c7d2fe" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#4338ca"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场测评 #023</text>
+  <text x="68" y="178" fill="#312e81" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">电信、联通、移动三网</text>
+  <text x="68" y="230" fill="#312e81" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">晚高峰实测方法与节点</text>
+  <text x="68" y="282" fill="#312e81" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">适配观察</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="68" y="404" fill="#4338ca" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 机场测评</text>
+  <rect x="445" y="120" width="430" height="300" rx="16" fill="#fff" stroke="#c7d2fe" stroke-width="2"/>
+        <line x1="460" y1="200" x2="860" y2="200" stroke="#c7d2fe" stroke-dasharray="4 4"/>
+        <line x1="460" y1="300" x2="860" y2="300" stroke="#c7d2fe" stroke-dasharray="4 4"/>
+        <polygon points="460,400 460,360 540,286 620,221 700,169 780,241 860,175 860,400" fill="#6366f1" opacity="0.18"/>
+        <polyline fill="none" stroke="#4338ca" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="460,360 540,286 620,221 700,169 780,241 860,175"/>
+        <circle cx="460" cy="360" r="6" fill="#fff" stroke="#4338ca" stroke-width="3"/><circle cx="540" cy="286" r="6" fill="#fff" stroke="#4338ca" stroke-width="3"/><circle cx="620" cy="221" r="6" fill="#fff" stroke="#4338ca" stroke-width="3"/><circle cx="700" cy="169" r="6" fill="#fff" stroke="#4338ca" stroke-width="3"/><circle cx="780" cy="241" r="6" fill="#fff" stroke="#4338ca" stroke-width="3"/><circle cx="860" cy="175" r="6" fill="#fff" stroke="#4338ca" stroke-width="3"/>
+</svg>

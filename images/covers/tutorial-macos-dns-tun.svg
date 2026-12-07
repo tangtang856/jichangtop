@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g109" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fef9c3"/>
+    </linearGradient>
+    <pattern id="p_g109" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#a16207" opacity="0.14"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g109)"/>
+  <rect width="960" height="540" fill="url(#p_g109)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#fde047" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#a16207"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">使用教程 #110</text>
+  <text x="68" y="178" fill="#713f12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">macOS 开启 T</text>
+  <text x="68" y="230" fill="#713f12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">UN 模式后无法联网</text>
+  <text x="68" y="282" fill="#713f12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">或 DNS 异常的…</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#fde047" stroke-width="2"/>
+  <text x="68" y="404" fill="#a16207" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 使用教程</text>
+  <rect x="470" y="115" width="380" height="310" rx="16" fill="#fff" stroke="#fde047" stroke-width="2"/>
+        <circle cx="660" cy="270" r="112" fill="none" stroke="#fef9c3" stroke-width="18"/>
+        <circle cx="660" cy="270" r="112" fill="none" stroke="#a16207" stroke-width="18" stroke-dasharray="335 704" stroke-linecap="round" transform="rotate(-90 660 270)"/>
+        <circle cx="660" cy="270" r="76" fill="none" stroke="#fef9c3" stroke-width="14"/>
+        <circle cx="660" cy="270" r="76" fill="none" stroke="#eab308" stroke-width="14" stroke-dasharray="289 478" stroke-linecap="round" transform="rotate(-60 660 270)"/>
+        <circle cx="660" cy="270" r="36" fill="#fefce8"/>
+        <circle cx="660" cy="270" r="14" fill="#a16207"/>
+</svg>

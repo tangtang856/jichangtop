@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g124" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <pattern id="p_g124" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#6d28d9" stroke-width="1" opacity="0.1"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g124)"/>
+  <rect width="960" height="540" fill="url(#p_g124)"/>
+  <rect x="34" y="34" width="892" height="472" rx="22" fill="#ffffff" fill-opacity="0.72" stroke="#ddd6fe" stroke-width="2"/>
+  <rect x="68" y="84" width="188" height="36" rx="18" fill="#6d28d9"/>
+  <text x="162" y="107" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">使用教程 #125</text>
+  <text x="68" y="178" fill="#4c1d95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">不开软路由也能共享：</text>
+  <text x="68" y="230" fill="#4c1d95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">电脑开启局域网代理供</text>
+  <text x="68" y="282" fill="#4c1d95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">手机/游戏机使用教程</text>
+  <line x1="68" y1="364" x2="360" y2="364" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="68" y="404" fill="#6d28d9" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">JichangTop.wiki</text>
+  <text x="68" y="432" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">首选机场推荐 · 使用教程</text>
+  <line x1="560" y1="220" x2="535" y2="128" stroke="#4c1d95" stroke-width="6" stroke-linecap="round"/>
+        <line x1="760" y1="220" x2="785" y2="128" stroke="#4c1d95" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="535" cy="128" r="12" fill="#8b5cf6" opacity="0.35"/>
+        <circle cx="785" cy="128" r="12" fill="#8b5cf6" opacity="0.35"/>
+        <rect x="495" y="220" width="330" height="110" rx="18" fill="#fff" stroke="#6d28d9" stroke-width="3"/>
+        <circle cx="545" cy="275" r="11" fill="#6d28d9"/>
+        <circle cx="585" cy="275" r="11" fill="#8b5cf6"/>
+        <circle cx="625" cy="275" r="11" fill="#ddd6fe"/>
+        <rect x="675" y="263" width="115" height="24" rx="12" fill="#ede9fe"/>
+</svg>
